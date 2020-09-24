@@ -7,4 +7,4 @@ What-what? You haven’t felt the punch of some hairy australian? Do you just wa
 
 ***
 
-<h1 align="center" style="color:#ff6c36">ADVANCED SAXTON HALE ([ASH] for short)</h1>
+<h1 align="center">ADVANCED SAXTON HALE ([ASH] for short)</h1>
