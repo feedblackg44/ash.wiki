@@ -8,7 +8,7 @@
 - **Speed balance**: Less remaining health = more movement speed.
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Immunity**: Harder to push, nullify bleed.
-- **Taunt damage reduction**: players that are under effect of boss rage will get 50% less damage from said boss.
+- Taunt damage reduction: players that are under effect of boss rage will get 50% less damage from said boss.
 
 # Horseless Headless Horsemann Jr.
 - **Huge Damage**: your melee weapon deals 201.5 point of damage
@@ -23,8 +23,8 @@
 - **Speed balance**: Less remaining health = more movement speed.
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Immunity**: Harder to push, nullify bleed.
-- **Taunt damage reduction**: players that are under effect of boss rage will get 50% less damage from said boss.
-- **Boss can't perform super-jump**.
+- Taunt damage reduction: players that are under effect of boss rage will get 50% less damage from said boss.
+- Boss can't perform super-jump.
 
 # Easter Bunny
 - **Huge Damage**: your melee weapon deals 201.5 point of damage
@@ -37,8 +37,8 @@
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Greater jump height**: Easter Bunny’s regular jumps are higher than other bosses’. Don’t get too cocky when you try to get away with your jumping.
 - **Immunity**: Harder to push, nullify bleed.
-- **Taunt damage reduction**: players that are under effect of boss rage will get 50% less damage from said boss. Note that it is a MELEE damage reduction – Easter Bunny’s explosive eggs still deal the same amount of damage as before.
-- **You can’t directly attack your foes while under the effects of rage**.
+- Taunt damage reduction: players that are under effect of boss rage will get 50% less damage from said boss. Note that it is a MELEE damage reduction – Easter Bunny’s explosive eggs still deal the same amount of damage as before.
+- You can’t directly attack your foes while under the effects of rage.
 
 # Christian Brutal Sniper
 - **Huge Damage**: your melee weapon deals 201.5 point of damage
@@ -50,8 +50,8 @@
 - **Speed balance**: Less remaining health = more movement speed.
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Immunity**: Nullify bleed.
-- **Taunt damage reduction**: players that are under effect of boss rage will get 50% less damage from said boss.
-- **Rage stun range is smaller than other bosses’ one**.
+- Taunt damage reduction: players that are under effect of boss rage will get 50% less damage from said boss.
+- Rage stun range is smaller than other bosses.
 
 # Vagineer
 - **Huge Damage**: your melee weapon deals 201.5 point of damage
@@ -63,7 +63,7 @@
 - **Speed balance**: Less remaining health = more movement speed.
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Immunity**: Harder to push, nullify bleed.
-- **Taunt damage reduction**: players that are under effect of boss rage will get 50% less damage from said boss.
+- Taunt damage reduction: players that are under effect of boss rage will get 50% less damage from said boss.
 
 # The Agent
 - **Big Damage**: your melee weapon deals 60 damage and can perform a backstab. Also it has a damage multiplier against buildings.
@@ -79,8 +79,8 @@
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Immunity**: Nullify bleed, -3 sec mad-milk / jarate duration.
 - **Taunt damage reduction**: players that are under effect of boss rage will get 50% less damage from said boss.
-- **If you’re not going for a backstab, the damage is significantly lower than any other boss**.
-- **Rage stun range is smaller than the other bosses’ one**.
+- If you’re not going for a backstab, the damage is significantly lower than any other boss.
+- Rage stun range is smaller than the other bosses.
 
 # Mini-Saxton Hale [Secret boss]
 - **Big Damage**: your melee weapon deals 105 damage.
@@ -95,5 +95,5 @@
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Immunity**: Harder to push, nullify bleed.
 - **Taunt damage reduction**: players that are under effect of boss rage will get 50% less damage from said boss.
-- **Deals less damage than majority of other bosses**.
-- **Less HP than any other boss**.
+- Deals less damage than majority of other bosses.
+- Less HP than any other boss.
