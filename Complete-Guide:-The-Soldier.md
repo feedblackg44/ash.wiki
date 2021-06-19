@@ -13,7 +13,7 @@
 
 **Rocket Jumper**:
 * **[ASH] +** This weapon is permitted!
-* **[ASH] -** -80% clip size
+* **[ASH] –** -80% clip size
 
 **Liberty Launcher**:
 * [Without changes]
@@ -25,7 +25,7 @@
 * **[ASH] +** 25% faster reload.
 * **[ASH] +** +150% clip size.
 * **[ASH] +** Can’t be overfilled with rockets as before.
-* **[ASH] -** -15% damage penalty.
+* **[ASH] –** -15% damage penalty.
 
 **Air Strike**:
 * **[VSH] +** Every 300 damage give +1 rocket to clip size.
@@ -83,7 +83,7 @@ Righteous Bison:
 
 **Half-Zatoichi**:
 * **[ASH] +** On Hit: restore 100 HP.
-* **[ASH] -** -50% swing rate penalty.
+* **[ASH] –** -50% swing rate penalty.
 
 **Disciplinary Action**:
 * **[ASH] +** On Hit: gain speed increase for 20 sec.
