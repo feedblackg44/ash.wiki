@@ -15,9 +15,9 @@
 - **Teleportaion**: look and and hold [RMB]. Release [RMB] when your teleportation meter is filled by 100% while also continuing to look up. You will instantly teleport to one of surviving players, but you also will be stunned for 3 seconds. CRTL teleportation also works.
 - **Wall Climb**: hit a wall with [LMB] to perform a wall climb. You can perform this ability an infinite amount of times.
 - **Rage**: perform a taunt or call a medic to activate rage. In rage you will get less damage and all players nearby will be either stunned or scared to the point where they can’t use their weapons. Trick of treat?
-- **Spell "Teleport" (Codename: Tactical Landing) [3 kills required]**: press the reload button to throw a fireball which explodes on contact with surface, dealing damage to players, and will instantly teleport you to place where it collided with the surface.
-- **Spell "Meteor Strike" (Codename: Airstrike) [4 kills required]**: press the reload button to throw a fireball which causes a explosive meteor storm around the place where it hits. Meteors kill players instantly on impact (exceptions: damage nullifiers or reductors, like Medic’s Ubercharge)
-- **Spell "Energyball" (Codename: Magnetic Sphere) [5 kills required]**: press the reload button to throw a big but slow energyball, which attacts players into itself, while dealing considerable damage.
+- **Spell "Teleport" [3 kills required]**: press the reload button to throw a fireball which explodes on contact with surface, dealing damage to players, and will instantly teleport you to place where it collided with the surface.
+- **Spell "Meteor Strike" [4 kills required]**: press the reload button to throw a fireball which causes a explosive meteor storm around the place where it hits. Meteors kill players instantly on impact (exceptions: damage nullifiers or reductors, like Medic’s Ubercharge)
+- **Spell "Energy Ball" [5 kills required]**: press the reload button to throw a big but slow energy ball, which sucking players into itself, while dealing considerable damage.
 - **Weighdown**: you can’t get to the ground for some reason for too long? Don’t worry, just look down and press the CTRL button to quickly plummet to the ground level.
 - **Heavyweight**: jump on heads of your foes to deal 3.1x of your own falling damage. Most likely it will ensure that you break their skulls.
 - **Speed balance**: Less remaining health = more movement speed.
