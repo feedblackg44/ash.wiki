@@ -39,12 +39,12 @@ Some cheats can be typed only when you are alive and on mercenaries’ team.
 Cheats can’t be typed when the round is over or it has not begun yet.
 Almost every cheat can be used only once on the map. Don't even try to spam it after using it.
 
-- **IDDQD**: a text message text "Your memory serves you well!" is displayed. _You have HUGE guts!_
-- **AEZAKMI**: a text message text "Your memory serves you well!" is displayed. _Also no police from Las Venturas will be on your tail ever again!_
+- **IDDQD**: a text message text "Your memory serves you well!" is displayed.
+- **AEZAKMI**: a text message text "Your memory serves you well!" is displayed.
 - **SV_CHEATS**: a text message "Are you sure that it should be written in the chat?" is displayed.
 - **MOOTANGO**: plays the "Moo" sound
 - **SEEMAN**: plays the "See?" sound
-- **HOTNIGHT**: activates friendly damage after the round is over. _Want to show your teammates some firework fun?_
+- **HOTNIGHT**: activates friendly damage after the round is over.
 - **NEEDADISPENSERHERE**: Turns scout in a moving dispenser colored in his team’s color. 80% movement speed penalty. Weapons can’t be used.
-- **ULLAPOOLWAR**: Every non-boss player becomes a demoman with Ullapool Caber instead of their melee weapon! _Use this to piss off tryhards!_
-- **BUSHMANRULES**: Every non-boss players become snipers armed only with Bushwacka! _Use this to piss off tryhards!_
+- **ULLAPOOLWAR**: Every non-boss player becomes a demoman with Ullapool Caber instead of their melee weapon!
+- **BUSHMANRULES**: Every non-boss players become snipers armed only with Bushwacka!
