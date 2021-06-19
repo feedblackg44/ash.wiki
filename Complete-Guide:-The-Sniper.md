@@ -52,7 +52,6 @@
 * **[ASH] +** Blocks one successful hit from a boss, after which the shield self-destructs.
 
 **Darwin’s Danger Shield**:
-* **[VSH] +** Adds a special incendiary SMG.
 * **[ASH] +** Regenerates 1 ammo for primary weapon every 5 sec.
 
 **Cozy Camper**:
