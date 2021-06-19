@@ -1,7 +1,7 @@
-# Class Abilities:
+# Class Abilities
 * **[VSH] –** Bosses wll automatically restore rage meter to 100% when only scouts remain alive.
 
-# PRIMARY
+# Primary
 **Scattergun**: [Vanilla]
 
 **Force-A-Nature**: [Vanilla]
@@ -22,7 +22,7 @@
 * **[ASH] +** Every mini-crit is converted to a crit.
 * **[ASH] +** A chance to slow down the boss on hit.
 
-# SECONDARY
+# Secondary
 **Pistol**:
 * **[VSH] +** Every shot is mini-crit boosted.
 
@@ -45,7 +45,7 @@
 **Mad Milk**:
 * **[ASH] +** On Hit: slows boss slightly.
 
-# MELEE
+# Melee
 **Bat**:
 * **[ASH] +** +20% damage bonus.
 
