@@ -20,9 +20,9 @@ The first round of the map is always a classic Arena experience. Try not to get 
 ### Glossary
 * **[VSH]** - Versus Saxton Hale
 * **[ASH]** - Advanced Saxton Hale
-* **[LMB]** – left mouse button
-* **[MMB]** – middle mouse button
-* **[RMB]** – right mouse button
+* [LMB] – left mouse button
+* [MMB] – middle mouse button
+* [RMB] – right mouse button
 * sec. – 1 second
 * HP - Hit Points – health
 * Brave Jump – alternate name for bosses’ super-jump
