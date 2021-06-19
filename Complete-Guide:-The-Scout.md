@@ -22,7 +22,7 @@
 * **[ASH] +** Every mini-crit is converted to a crit.
 * **[ASH] +** A chance to slow down the boss on hit.
 
-# SECONDARY:
+# SECONDARY
 **Pistol**:
 * **[VSH] +** Every shot is mini-crit boosted.
 
@@ -45,7 +45,7 @@
 **Mad Milk**:
 * **[ASH] +** On Hit: slows boss slightly.
 
-# MELEE:
+# MELEE
 **Bat**:
 * **[ASH] +** +20% damage bonus.
 
