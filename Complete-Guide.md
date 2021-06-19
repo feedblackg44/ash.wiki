@@ -32,10 +32,6 @@ The first round of the map is always a classic Arena experience. Try not to get 
 * Flare Jump – knockback caused by Flare Gun or Detonator (Scorch Shot one doesn’t qualify)
 * [Without changes] – the weapon/tool is unchanged from regular TF2 parameters.
 
-The primary guide content is divided into two parts for convenience.
-- Boss abilities
-- Class changes
-
 ### Cheats
 Just a little warning!
 
