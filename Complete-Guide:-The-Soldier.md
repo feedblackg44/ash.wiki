@@ -1,4 +1,4 @@
-# Class Abilities:
+# Class Abilities
 * [Without changes]
 
 # Primary
