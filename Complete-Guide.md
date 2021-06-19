@@ -7,7 +7,7 @@ What-what? You haven’t felt the punch of some hairy australian? Do you just wa
 
 ***
 
-<h1 align="center">ADVANCED SAXTON HALE ([ASH] for short)</h1>
+<h1 align="center">ADVANCED SAXTON HALE [ASH]</h1>
 
 ### Brief introduction
 This is a global modification in which mercs are forced to work together in one team against one of the bosses. The main objective is to kill aforementioned boss (or capture the point). Boss’ objective is the same – to kill all mercs who are standing in his/her way (or defend the point). This modification is a major revision and rebalance of “VS Saxton Hale” modification, that means lots of alterations came from there, but let’s go from point to point.
