@@ -48,7 +48,7 @@
 
 **Spy-cicle**:
 * **[ASH] +** Boss won’t be notified on a backstab.
-* **[ASH] –** -x1.2 Backstab damage.
+* **[ASH] –** -x1.2% Backstab damage.
 
 # PDA
 **Invis Watch**:
