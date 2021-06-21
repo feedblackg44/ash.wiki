@@ -93,6 +93,6 @@
 - **Speed balance**: Less remaining health = more movement speed.
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Immunity**: Harder to push, nullify bleed.
-- **Taunt damage reduction**: players that are under effect of boss rage will get 50% less damage from said boss.
+- Taunt damage reduction: players that are under effect of boss rage will get 50% less damage from said boss.
 - Deals less damage than majority of other bosses.
 - Less HP than any other boss.
