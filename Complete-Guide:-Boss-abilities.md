@@ -66,9 +66,9 @@
 - Taunt damage reduction: players that are under effect of boss rage will get 50% less damage from said boss.
 
 # The Agent
-- **Big Damage**: your melee weapon deals 60 damage and can perform a backstab. Also it has a damage multiplier against buildings.
+- **Big Damage**: your melee weapon deals 96 damage and can perform a backstab. Also it has a damage multiplier against buildings.
 - **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CTRL instead of [RMB] to perform a brave crouch jump.
-- **Rage**: perform a taunt or call a medic to activate rage. In rage you will get less damage and all players nearby will be either stunned or scared to the point where they can’t use their weapons. After activation of rage one of your fallen enemies will be summoned as a hologram. The hologram looks just like you, but can use the Ambassador along with knife and sapper. It only has 400 HP, but the radius required for cloaking is also smaller. You also can't be the hologram twice, so count your shots and don't go Doom Slayer on an Ubercharged Heavy with full ammunition.
+- **Rage**: perform a taunt or call a medic to activate rage. In rage you will get less damage and all players nearby will be either stunned or scared to the point where they can’t use their weapons. After activation of rage one of your fallen enemies will be summoned as a hologram. The hologram looks just like you, but can use the Ambassador along with knife and sapper. It only has 400 HP, but the radius required for cloaking is also smaller. Player hologram also can't be the hologram twice.
 - **Special ability "Bomb"**: press the reload button to activate this special ability. It activates after 3 sec. and lasts for about 9 sec. While with the bomb, get close to one of players to place it on him. Press the reload button again to obliterate the victim. Resulting explosion kills the victim and also severely damages any players nearby. Medic’s Ubercharge protects from the Bomb. All Demoman shields and Sniper's Razorback protect the wearer from explosion, destroying themselves in progress. Bonk! Atomic Punch also protects from the Bomb.
 - **Cloaking**: when far enough from your foes you will automatically cloak.
 - **Sapper**: your sapper is one hell of a building destructor. It gains a bonus to destroying buildings.
@@ -78,7 +78,7 @@
 - **Speed balance**: Less remaining health = more movement speed.
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Immunity**: Nullify bleed, -3 sec mad-milk / jarate duration.
-- **Taunt damage reduction**: players that are under effect of boss rage will get 50% less damage from said boss.
+- Taunt damage reduction: players that are under effect of boss rage will get 50% less damage from said boss.
 - If you’re not going for a backstab, the damage is significantly lower than any other boss.
 - Rage stun range is smaller than the other bosses.
 
