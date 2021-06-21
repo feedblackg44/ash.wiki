@@ -71,7 +71,7 @@
 * **[ASH] +** +20% damage bonus.
 
 **Axtinguisher**:
-* **[ASH] +** If boss is hit during a Flare Jump, a backstab-esque damage is dealt.
+* **[ASH] +** If boss is hit during a Flare Jump, a backstab-esque damage is dealt. (Market Gardening Pyro!)
 
 **Homewrecker**:
 * **[ASH] +** On Hit: stuns boss for 0,7 sec.
