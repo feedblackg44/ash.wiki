@@ -29,24 +29,24 @@
 **Stickybomb Launcher**:
 * [Without changes]
 
-**Chargin’ Targe**:
-* **[ASH] +** After successful hit from boss the shield explodes, dealing 455 damage.
-* **[ASH] –** 0,35 sec. decrease in charge duration.
-
 **Sticky Jumper**:
 * **[ASH] +** This weapon is permitted!
 * **[ASH] –** -7 active sticky bombs. (you can deploy only one at a time)
-
-**Splendid Screen**:
-* [Without changes]
-
-**Tide Turner**:
-* [Without changes]
 
 **Quickiebomb Launcher**:
 * **[ASH] +** Stickies will self-detonate when boss is in explosion radius and there is no obstacles between them.
 * **[ASH] –** -4 active sticky bombs.
 * **[ASH] –** -1 sec sec slower bomb arm time.
+
+**Chargin’ Targe**:
+* **[ASH] +** After successful hit from boss the shield explodes, dealing 455 damage.
+* **[ASH] –** 0,35 sec. decrease in charge duration.
+
+**Splendid Screen**:
+* **[ASH] +** Absorbs fatal damage twice, afterwards breaks.
+
+**Tide Turner**:
+* [Without changes]
 
 # Melee
 **Bottle**:
