@@ -78,7 +78,6 @@
 - **Speed balance**: Less remaining health = more movement speed.
 - **Health balance**: If round begins with more players, then boss max health will also increase.
 - **Immunity**: Nullify bleed, -3 sec mad-milk / jarate duration.
-- Taunt damage reduction: players that are under effect of boss rage will get 50% less damage from said boss.
 - If you’re not going for a backstab, the damage is significantly lower than any other boss.
 - Rage stun range is smaller than the other bosses.
 
