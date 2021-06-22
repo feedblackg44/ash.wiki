@@ -28,7 +28,7 @@
 
 # Easter Bunny
 - **Huge Damage**: your melee weapon deals 201.5 point of damage
-- **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CNRL instead of [RMB] to perform a brave crouch jump.
+- **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CTRL instead of [RMB] to perform a brave crouch jump.
 - **Rage**: perform a taunt or call a medic to activate rage. In rage you will get less damage and all players nearby will be either stunned or scared to the point where they can’t use their weapons. Easter Bunny will also be forced to use a 50-shot egg launcher which chaotically launches explosive eggs which damage players unlucky enough to be near the Bunny.
 - **Special ability "Flashbang Grenade"**: press the reload button to get a special egg launcher with one shot. The egg will flash every player screen in its explosion radius as long as it deals even 1 damage to them (Medic’s Ubercharge nullifies this effect if activated BEFORE the explosion)
 - **Weighdown**: you can’t get to the ground for some reason for too long? Don’t worry, just look down and press the CTRL button to quickly plummet to the ground level.
@@ -42,7 +42,7 @@
 
 # Christian Brutal Sniper
 - **Huge Damage**: your melee weapon deals 201.5 point of damage
-- **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CNRL instead of [RMB] to perform a brave crouch jump.
+- **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CTRL instead of [RMB] to perform a brave crouch jump.
 - **Rage**: perform a taunt or call a medic to activate rage. In rage you will get less damage and all players nearby will be either stunned or scared to the point where they can’t use their weapons. Right after using the ability you get the Hunstman (the bow). Amount of arrows you get is dependent on the number of players still alive. You can use the bow until it runs out of ammo.
 - **Special ability "Infection"**: press the reload button to activate this ability. If one of mercenaries is close enough to you, he will get an infection, which will weaken him every second. If he tries to approach other mercenaries, they will get sick too. You can infect someone in a timespan of 10 sec., the infection itself lasts for 20 sec., dealing 160 damage total. Beware – Medic’s Ubercharge instantly cures the infected person.
 - **Weighdown**: you can’t get to the ground for some reason for too long? Don’t worry, just look down and press the CTRL button to quickly plummet to the ground level.
@@ -55,7 +55,7 @@
 
 # Vagineer
 - **Huge Damage**: your melee weapon deals 201.5 point of damage
-- **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CNRL instead of [RMB] to perform a brave crouch jump.
+- **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CTRL instead of [RMB] to perform a brave crouch jump.
 - **Rage**: perform a taunt or call a medic to activate rage. In rage you will get an Ubercharge and all players nearby will be either stunned or scared to the point where they can’t use their weapons. If pyro attempts to airblast you, he will consume more fuel to airblast and you will get a bonus time for your Ubercharge.
 - **Special ability "Grapple"**: press the reload button to activate a grapple. It is avaliable for 20 sec. Grapple allows to pull yourself to any object while also gaining immunity to knockback. If grapple hits a player, a severe bleeding will incur. But be careful, he can still attack. Also don’t attach to Ubercharged players to avoid lots of damage to yourself.
 - **Weighdown**: you can’t get to the ground for some reason for too long? Don’t worry, just look down and press the CTRL button to quickly plummet to the ground level.
@@ -83,7 +83,7 @@
 
 # Mini-Saxton Hale [Secret boss]
 - **Big Damage**: your melee weapon deals 105 damage.
-- **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CNRL instead of [RMB] to perform a brave crouch jump.
+- **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CTRL instead of [RMB] to perform a brave crouch jump.
 - **Rage**: perform a taunt or call a medic to activate rage. In rage you will get less damage and all players nearby will be either stunned or scared to the point where they can’t use their weapons. Rip and tear with no concern!
 - **Special ability "Shield"**: hold the reload button to activate shield. In shield mode knockback caused by every source of it is nullified and you gain the Battalion’s Backup-like effect (immunity to crits and major damage reduction). Special ability lasts for 12 seconds.
 - **Small size**: you can get to the places nobody else can. Also you can’t be seen as clearly.
