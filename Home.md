@@ -2,7 +2,7 @@ If you’re reading this, mister mercenary, that means you have already understo
 
 ...Well, or you were HIM, but you’ve been beaten down by a bunch of psychos, I mean mercenaries! They’re called like that, right?
 
-What-what? You haven’t felt the punch of some hairy australian? Do you just want to know more? Right... Okay, let’s get to it.
+What-what? You haven’t felt the punch of some hairy Australian? Do you just want to know more? Right... Okay, let’s get to it.
 
 
 ***
@@ -31,6 +31,17 @@ The first round of the map is always a classic Arena experience. Try not to get 
 * Sticky Jump – knockback caused by sticky bombs
 * Flare Jump – knockback caused by Flare Gun or Detonator (Scorch Shot one doesn’t qualify)
 * [Without changes] – the weapon/tool is unchanged from regular TF2 parameters.
+
+### Rock Paper Scissors
+The winner mercenary deals significant damage to the boss. Winning 3'rd times in a row will instantly kills your opponent. Only Saxton Hale with Shield can survive. When the boss is winning, Ubercharge, Razorback or Demoman's shields will absorb the damage and can save the victim, otherwise it's impossible to survive the damage.
+
+### A new End-Round Statistic
+Now it's show TOP-5 score by damage instead of TOP-3. It's also show:
+- Total boss Rages and Special abilities activation count;
+- Total Headshots;
+- Total Backstabs;
+- Total Ubercharges;
+- Who made a final blow;
 
 ### Cheats
 Just a little warning!
