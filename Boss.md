@@ -81,7 +81,7 @@
 - If you’re not going for a backstab, the damage is significantly lower than any other boss.
 - Rage stun range is smaller than the other bosses.
 
-# Mini-Saxton Hale [Secret boss]
+# Mini-Saxton Hale [Secret Boss]
 - **Big Damage**: your melee weapon deals 105 damage.
 - **Super-jump**: look up and hold [RMB]. If you hold [RMB] longer, then the boss will jump higher. You can also hold CTRL instead of [RMB] to perform a brave crouch jump.
 - **Rage**: perform a taunt or call a medic to activate rage. In rage you will get less damage and all players nearby will be either stunned or scared to the point where they can’t use their weapons. Rip and tear with no concern!
