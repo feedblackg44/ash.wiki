@@ -23,13 +23,6 @@ The first round of the map is always a classic Arena experience. Try not to get 
 * [LMB] – left mouse button
 * [MMB] – middle mouse button
 * [RMB] – right mouse button
-* sec. – 1 second
-* HP - Hit Points – health
-* Brave Jump – alternate name for bosses’ super-jump
-* Rocket Jump – knockback caused by rocket
-* Grenade Jump – knockback caused by grenade
-* Sticky Jump – knockback caused by sticky bombs
-* Flare Jump – knockback caused by Flare Gun or Detonator (Scorch Shot one doesn’t qualify)
 * [Without changes] – the weapon/tool is unchanged from regular TF2 parameters.
 
 ### Rock Paper Scissors
