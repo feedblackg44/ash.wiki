@@ -43,6 +43,11 @@ Now it's show TOP-5 score by damage instead of TOP-3. It's also show:
 - Total Ubercharges;
 - Who made a final blow;
 
+### Maps available
+* arena_ [Arena]
+* koth_ [King of the Hill]
+* vsh_ [VS Saxton Hale Arena]
+
 ### Cheats
 Just a little warning!
 
