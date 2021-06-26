@@ -58,3 +58,10 @@ Some cheats can be used only when you are alive and on mercenaries team.
 Cheats can’t be used when the round is over or it has not begun yet.
 
 Almost every cheat can be used only once on the map. Don't even try to spam it after using it.
+
+### Dev Only - Weapon Attributes
+You can modify every in-game item attributes by simply editing **/tf/addons/sourcemod/gamedata/ash.txt** file.
+There's some examples inside how to do that. It's possible not only edit existing items, but also adds some new stuff.
+
+### Dev Only - ASH Addons
+ASH supports plugin addons. ASH emulates VSH Api, so you can use every old VSH plugins like VSH Health Bar.
