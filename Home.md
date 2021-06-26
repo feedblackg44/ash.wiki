@@ -64,4 +64,7 @@ You can modify every in-game item attributes by simply editing **/tf/addons/sour
 There's some examples inside how to do that. It's possible not only edit existing items, but also adds some new stuff.
 
 ### Dev Only - ASH Addons
-ASH supports plugin addons. ASH emulates VSH Api, so you can use every old VSH plugins like VSH Health Bar.
+ASH supports plugin addons. So you can write your own modules. Like **ASH_HudDamage** or **ASH_Timer**
+
+### Dev Only - VSH->ASH Backwards Compatibility
+ASH emulates VSH Api, so you can use every old VSH plugins like **VSH Health Bar**.
