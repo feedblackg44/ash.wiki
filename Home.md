@@ -59,6 +59,10 @@ Cheats can’t be used when the round is over or it has not begun yet.
 
 Almost every cheat can be used only once on the map. Don't even try to spam it after using it.
 
+### Improved In-Game Help
+Because not all of server players want to read this wiki, we had to improve the help page. Now it's possible to see a compact wiki inside the game using **/haleclass**. It's working not only for players, the boss can see it too. Help shows during the round start, but can be disabled using **/haleclassinfotoggle**. Both commands can be accessed using default **/hale** menu.
+
+
 ### Dev Only - Weapon Attributes
 You can modify every in-game item attributes by simply editing **/tf/addons/sourcemod/gamedata/ash.txt** file.
 There's some examples inside how to do that. It's possible not only edit existing items, but also adds some new stuff.
