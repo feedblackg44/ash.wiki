@@ -50,7 +50,7 @@ Try to enter these commands in chat and something strange may happen.
 - **MOOTANGO**: plays the "Moo" sound
 - **SEEMAN**: plays the "See?" sound
 - **HOTNIGHT**: activates friendly damage after the round is over.
-- **NEEDADISPENSERHERE**: Turns scout in a moving dispenser colored in his team’s color. 80% movement speed penalty. Weapons can’t be used.
+- **NEEDADISPENSERHERE**: Turns scout into a moving dispenser colored in his team’s color. 80% movement speed penalty. Weapons can’t be used.
 - **ULLAPOOLWAR**: Every non-boss player becomes a demoman with Ullapool Caber instead of their melee weapon!
 - **BUSHMANRULES**: Every non-boss players become snipers armed only with Bushwacka!
 
