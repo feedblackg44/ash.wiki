@@ -25,15 +25,16 @@ The first round of the map is always a classic Arena experience.
 
 ### Rock Paper Scissors
 You can play RPS with the boss!
-The winner mercenary deals significant damage to the boss. Winning 3'rd times in a row will instantly kills any boss. Only Saxton Hale with Shield can survive. When the boss is winning, Ubercharge, Razorback, Damage resists or Demoman's shields will absorb the damage and can save the victim, otherwise it's impossible to survive when you loose in RPS.
+The winner mercenary deals significant damage to the boss. Winning 3'rd times in a row will instantly kills any boss it he doesn't activate uber, shield or something what can reduce or nullify the damage. When the boss is winning, Ubercharge, Razorback, Damage resists or Demoman's shields will absorb the damage and can save the victim, otherwise it's impossible to survive when you loose in RPS. Winning counter for player is reset after each losing.
 
 ### A new End-Round Statistic
 Now it's show TOP-5 score by damage instead of TOP-3. It's also show:
+- Boss HP (Remaining / Total);
 - Total boss Rages and Special abilities activation count;
 - Total Headshots;
 - Total Backstabs;
 - Total Ubercharges;
-- Who made a final blow;
+- Who made a final blow (if boss was killed by someone);
 
 ### Maps available
 * arena_ [Arena]
@@ -61,7 +62,6 @@ Almost every cheat can be used only once on the map. Don't even try to spam it a
 
 ### Improved In-Game Help
 Because not all of server players want to read this wiki, we had to improve the help page. Now it's possible to see a compact wiki inside the game using **/haleclass**. It's working not only for players, the boss can see it too. Help shows during the round start, but can be disabled using **/haleclassinfotoggle**. Both commands can be accessed using default **/hale** menu.
-
 
 ### Dev Only - Weapon Attributes
 You can modify every in-game item attributes by simply editing **/tf/addons/sourcemod/gamedata/ash.txt** file.
